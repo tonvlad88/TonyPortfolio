@@ -56,6 +56,10 @@
       Dark is the default — the starfield backdrop is the site's identity — so
       only an explicit choice by the visitor switches to light.
       Must stay inline and blocking.
+
+      The Content-Security-Policy in vercel.json only runs this script while its
+      sha256 hash matches. After editing it, copy the new hash from the browser
+      console error on the deployed site into vercel.json.
     -->
     <script>
       (function () {
