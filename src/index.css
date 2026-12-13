@@ -281,6 +281,35 @@
   padding: 0;
 }
 
+/* Pixel office on the company page, see components/PixelOffice.jsx */
+.office-floor {
+  background-color: #b98f63;
+  background-image:
+    linear-gradient(#a67d53 2px, transparent 2px),
+    linear-gradient(90deg, #a67d53 2px, transparent 2px);
+  background-size: 48px 24px;
+}
+
+.office-worker {
+  animation: office-type 1.8s steps(2, jump-none) infinite;
+}
+
+.office-code {
+  animation: office-code 4s steps(1) infinite;
+}
+
+@keyframes office-type {
+  50% {
+    transform: translateY(1px);
+  }
+}
+
+@keyframes office-code {
+  60% {
+    opacity: 0.25;
+  }
+}
+
 /* Respect users who ask the OS to reduce motion */
 @media (prefers-reduced-motion: reduce) {
   *,

@@ -25,3 +25,7 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# TonyPH Company headquarters: private, stays on this computer
+/company/
+/.claude/
