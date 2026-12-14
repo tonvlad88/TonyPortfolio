@@ -2,50 +2,57 @@
  * Content for the public /company page. This repository is public: keep
  * internal notes, plans and figures in the git-ignored company/ folder.
  *
- * `colors` dress each character in the pixel office (PixelOffice.jsx).
+ * Each `id` matches a character in src/office/people.js.
  */
 export const employees = [
   {
+    id: "manager",
+    nickname: "Jun",
+    role: "Office Manager",
+    job: "Takes my request, gives it to the right employee and checks the result.",
+    handsOver: "A plain answer: what was done, and what still needs my decision.",
+  },
+  {
     id: "operations",
+    nickname: "Inday",
     role: "Operations",
     job: "Checks every project and writes the status report.",
     handsOver: "A short report that starts with what needs a decision.",
-    colors: { shirt: "#38a3a5", hair: "#3b2a20", skin: "#e0a878" },
   },
   {
     id: "developer",
+    nickname: "Dodong",
     role: "Developer",
     job: "Fixes bugs and builds features, one project at a time.",
     handsOver: "A separate branch with tests, never a change to the live site.",
-    colors: { shirt: "#4c8f4f", hair: "#17191f", skin: "#c98d5e" },
   },
   {
     id: "reviewer",
+    nickname: "Tess",
     role: "Reviewer",
     job: "Tests the developer's work and looks for what could go wrong.",
     handsOver: "A verdict: ready, ready after fixes, or not ready.",
-    colors: { shirt: "#c2504a", hair: "#5a3420", skin: "#f0c39a" },
   },
   {
     id: "marketer",
+    nickname: "Jepoy",
     role: "Marketer",
     job: "Drafts posts and promos for each project's own audience.",
     handsOver: "Drafts only. Nothing is posted without approval.",
-    colors: { shirt: "#d98032", hair: "#17191f", skin: "#e0a878" },
   },
   {
     id: "support",
+    nickname: "Weng",
     role: "Support",
     job: "Writes user guides and reply drafts in plain language.",
     handsOver: "Steps a member can follow on a phone.",
-    colors: { shirt: "#d3b03c", hair: "#70421f", skin: "#c98d5e" },
   },
   {
     id: "librarian",
+    nickname: "Bong",
     role: "Librarian",
     job: "Keeps the company wiki correct so the others work from facts.",
     handsOver: "Pages that name their sources.",
-    colors: { shirt: "#8465b8", hair: "#2b2b33", skin: "#f0c39a" },
   },
 ];
 

@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect } from "react";
 import { Link } from "react-router-dom";
 import { ArrowLeft, ArrowRight, ExternalLink } from "lucide-react";
 
@@ -6,12 +6,9 @@ import { StarBackground } from "@/components/StarBackground";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { PixelOffice } from "@/components/PixelOffice";
-import { employees, ventures } from "@/constants/company";
+import { ventures } from "@/constants/company";
 
 export default function Company() {
-  const [selectedId, setSelectedId] = useState(employees[0].id);
-  const selected = employees.find((employee) => employee.id === selectedId);
-
   useEffect(() => {
     window.scrollTo(0, 0);
     const previousTitle = document.title;
@@ -41,7 +38,7 @@ export default function Company() {
               TonyPH Company
             </h1>
             <p className="mt-4 text-lg md:text-xl text-muted-foreground text-pretty">
-              One developer, six AI employees and four products. The AI team
+              One developer, seven AI employees and four products. The AI team
               prepares the work, and I approve what goes live.
             </p>
           </header>
@@ -51,24 +48,11 @@ export default function Company() {
               The office
             </h2>
             <p className="mt-2 mb-6 text-muted-foreground">
-              Pick a desk to see what each AI employee does. The scene is an
-              illustration, not a live feed.
+              The AI team is real, but this scene is just for fun, not a live
+              feed. On their breaks they gossip in Bisaya.
             </p>
 
-            <PixelOffice selectedId={selectedId} onSelect={setSelectedId} />
-
-            <div
-              aria-live="polite"
-              className="sticky bottom-4 mt-4 rounded-lg border border-border bg-card p-4 sm:p-6 grid gap-2 sm:grid-cols-[10rem_1fr] sm:gap-8 shadow-lg"
-            >
-              <h3 className="text-xl font-semibold">{selected.role}</h3>
-              <div className="space-y-2">
-                <p>{selected.job}</p>
-                <p className="text-muted-foreground">
-                  Hands over: {selected.handsOver}
-                </p>
-              </div>
-            </div>
+            <PixelOffice />
           </section>
 
           <section className="mt-20" aria-labelledby="ventures-heading">
